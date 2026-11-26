@@ -2,8 +2,6 @@
 
 > Turns a spreadsheet of commercial real estate listings into personalized first-touch emails for every listing broker, grouped by property type and state, in under a minute.
 
-▶ **[60-second demo](LOOM_LINK)** · 🌐 **[Live app](APP_LINK)**
-
 ![screenshot](docs/screenshot.png)
 
 ## The sales problem
