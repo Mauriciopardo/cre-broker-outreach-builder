@@ -1,0 +1,31 @@
+listing_id,broker_name,broker_email,brokerage,property_type,state,city,listing_title,asking_price_usd,size_sqft,days_on_market
+L001,Rachel Moreno,rachel.moreno@example.com,Lone Star Commercial Group,Industrial,TX,Houston,Cross-dock warehouse near Port of Houston,8450000,62000,41
+L002,Rachel Moreno,rachel.moreno@example.com,Lone Star Commercial Group,Industrial,TX,Pasadena,Flex industrial with 6 dock doors,3200000,24500,96
+L003,Rachel Moreno,rachel.moreno@example.com,Lone Star Commercial Group,Retail,TX,Houston,Strip center anchored by a grocery store,5900000,31000,22
+L004,Derek Whitfield,derek.whitfield@example.com,Bluebonnet Realty Advisors,Industrial,TX,Dallas,Last-mile distribution building off I-35,11200000,88000,15
+L005,Derek Whitfield,derek.whitfield@example.com,Bluebonnet Realty Advisors,Industrial,TX,Fort Worth,Cold storage facility with rail spur,6750000,40000,133
+L006,Derek Whitfield,derek.whitfield@example.com,Bluebonnet Realty Advisors,Office,TX,Plano,Class B medical office building,4100000,18000,67
+L007,Priya Natarajan,priya.natarajan@example.com,Sunbelt Capital Realty,Multifamily,TX,Austin,48-unit garden-style apartment community,13500000,52000,30
+L008,Priya Natarajan,priya.natarajan@example.com,Sunbelt Capital Realty,Multifamily,TX,San Marcos,24-unit student housing near campus,4800000,21000,78
+L009,Marcus Bell,marcus.bell@example.com,Gulfcoast Property Partners,Retail,FL,Tampa,Single-tenant quick-service restaurant NNN,2250000,3200,19
+L010,Marcus Bell,marcus.bell@example.com,Gulfcoast Property Partners,Retail,FL,St. Petersburg,Neighborhood retail center with 9 suites,7300000,28500,112
+L011,Marcus Bell,marcus.bell@example.com,Gulfcoast Property Partners,Multifamily,FL,Clearwater,16-unit value-add apartment building,3600000,14000,54
+L012,Sofia Alvarez,sofia.alvarez@example.com,Brickell Point Commercial,Office,FL,Miami,Boutique office building in Brickell,9800000,26000,88
+L013,Sofia Alvarez,sofia.alvarez@example.com,Brickell Point Commercial,Retail,FL,Miami,Street retail corner on Calle Ocho,4400000,6800,35
+L014,Sofia Alvarez,sofia.alvarez@example.com,Brickell Point Commercial,Retail,FL,Coral Gables,Freestanding bank branch building,3150000,4500,147
+L015,Tyler Greaves,tyler.greaves@example.com,Peachtree Industrial Brokers,Industrial,GA,Atlanta,Bulk distribution center with 36 ft clear height,24500000,210000,27
+L016,Tyler Greaves,tyler.greaves@example.com,Peachtree Industrial Brokers,Industrial,GA,Savannah,Warehouse 10 minutes from the port,9100000,75000,61
+L017,Tyler Greaves,tyler.greaves@example.com,Peachtree Industrial Brokers,Land,GA,Savannah,Industrial-zoned land parcel 22 acres,5200000,958320,180
+L018,Hannah Okafor,hannah.okafor@example.com,Magnolia Commercial Realty,Office,GA,Atlanta,Midtown office suite building,7600000,30500,104
+L019,Hannah Okafor,hannah.okafor@example.com,Magnolia Commercial Realty,Multifamily,GA,Decatur,32-unit mid-rise apartment building,8900000,34000,12
+L020,Jason Kim,jason.kim@example.com,Desert Sky Commercial,Industrial,AZ,Phoenix,Manufacturing building with heavy power,6300000,47000,73
+L021,Jason Kim,jason.kim@example.com,Desert Sky Commercial,Retail,AZ,Scottsdale,Pad site leased to a coffee chain,2900000,2400,9
+L022,Jason Kim,jason.kim@example.com,Desert Sky Commercial,Land,AZ,Mesa,Commercial land parcel at a signalized corner,1850000,130680,121
+L023,Laura Benson,laura.benson@example.com,Saguaro Investment Realty,Multifamily,AZ,Tempe,60-unit apartment community near ASU,15800000,58000,45
+L024,Laura Benson,laura.benson@example.com,Saguaro Investment Realty,Multifamily,AZ,Phoenix,20-unit renovated fourplex portfolio,5100000,19500,99
+L025,Laura Benson,laura.benson@example.com,Saguaro Investment Realty,Office,AZ,Phoenix,Two-story suburban office with parking,3700000,21000,160
+L026,Carlos Mendez,carlos.mendez@example.com,Lone Star Commercial Group,Retail,TX,San Antonio,Shadow-anchored retail with drive-thru pad,4650000,17500,58
+L027,Carlos Mendez,carlos.mendez@example.com,Lone Star Commercial Group,Land,TX,San Antonio,Retail-zoned land on a growth corridor,2400000,174240,203
+L028,Carlos Mendez,carlos.mendez@example.com,Lone Star Commercial Group,Industrial,TX,San Antonio,Small-bay industrial park with 12 units,5800000,36000,37
+L029,Emily Hart,emily.hart@example.com,Coastal Keys Realty,Retail,FL,Orlando,Outparcel near a theme-park corridor,3350000,5100,26
+L030,Emily Hart,emily.hart@example.com,Coastal Keys Realty,Multifamily,FL,Orlando,40-unit workforce housing community,9200000,38000,83

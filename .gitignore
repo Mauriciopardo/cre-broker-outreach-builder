@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project additions ---
+# Emails you download from the app
+emails_*.csv
+
+# Local tool folders
+.agents/
+.claude/
+.vscode/
