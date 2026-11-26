@@ -14,7 +14,7 @@ In CRE marketplaces, business development reps prospect brokers who already have
 - Download the whole segment's emails as a CSV, ready to load into a sequencing tool
 
 ## Why I built it
-As a Business Development Executive at a commercial real estate marketplace, my job was to win listing brokers. The replies came when I opened with their own property ("your 62,000 sq ft cross-dock near the Port of Houston has been up 41 days...") instead of a pitch. This tool does that research-to-first-draft step for a whole territory at once, so a rep spends their time on calls and follow-ups instead of copy-paste.
+As a Business Development Executive at Crexi, a commercial real estate marketplace, my job is to win listing brokers. The replies come when I open with their own property ("your 62,000 sq ft cross-dock near the Port of Houston has been up 41 days...") instead of a pitch. This tool does that research-to-first-draft step for a whole territory at once, so a rep spends their time on calls and follow-ups instead of copy-paste.
 
 ## How it works
 1. pandas reads the listings and groups them by property type and state
@@ -25,8 +25,18 @@ As a Business Development Executive at a commercial real estate marketplace, my 
 listings.csv → group by type + state → pick a segment → Claude writes 1 email per broker → review → download CSV
 ```
 
+## How I use it at work
+The app above runs on sample data through the Claude API. In my day-to-day prospecting at Crexi, I run the same workflow as a Claude skill in Claude in Chrome, so there's no app to deploy and no API cost:
+
+1. Open a brokerage's public listings page in Chrome.
+2. Ask Claude in the side panel to draft outreach for that page.
+3. Claude reads the listing grid, groups the brokers by property type and state, and writes one short email per broker using only the facts on the page.
+4. The emails are saved as drafts in my work inbox with no recipients. I review each one, add the broker's address and send it myself.
+
+The rules it follows are in [`claude-skill/SKILL.md`](claude-skill/SKILL.md): page facts only, read-only browsing, no recipients and no automatic sending, and an email style built on Benjamin Dennehy's Sales Matrix approach (open with their listing and one problem, give an easy no, end with one question).
+
 ## Tech
-Python · Streamlit · pandas · Claude API (structured outputs)
+Python · Streamlit · pandas · Claude API (structured outputs) · Claude in Chrome (live workflow)
 
 ## Run it yourself
 1. Clone the repo
